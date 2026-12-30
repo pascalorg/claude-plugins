@@ -22,10 +22,5 @@
   "documentationUrl": "https://editor.pascal.app/docs/capture/assistants",
   "supportUrl": "https://editor.pascal.app/capture/support",
   "privacyPolicyUrl": "https://editor.pascal.app/privacy",
-  "termsOfServiceUrl": "https://editor.pascal.app/terms",
-  "network": {
-    "hosts": [
-      "editor.pascal.app"
-    ]
-  }
+  "termsOfServiceUrl": "https://editor.pascal.app/terms"
 }
