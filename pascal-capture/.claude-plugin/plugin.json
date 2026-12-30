@@ -1,0 +1,31 @@
+{
+  "name": "pascal-capture",
+  "version": "1.0.0",
+  "description": "Turn site photos, measurements and voice notes into cited reports, punch lists and client updates. Check for missing evidence before leaving a job.",
+  "author": {
+    "name": "Pascal Group Inc.",
+    "email": "support@pascal.app",
+    "url": "https://pascal.app"
+  },
+  "displayName": "Pascal Capture",
+  "homepage": "https://capture.pascal.app",
+  "repository": "https://github.com/pascalorg/claude-plugins",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "construction",
+    "field reports",
+    "punch lists",
+    "site photos",
+    "inspections"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://editor.pascal.app/docs/capture/assistants",
+  "supportUrl": "https://editor.pascal.app/capture/support",
+  "privacyPolicyUrl": "https://editor.pascal.app/privacy",
+  "termsOfServiceUrl": "https://editor.pascal.app/terms",
+  "network": {
+    "hosts": [
+      "editor.pascal.app"
+    ]
+  }
+}

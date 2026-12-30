@@ -1,0 +1,6 @@
+{
+  "pascal-editor": {
+    "type": "http",
+    "url": "https://editor.pascal.app/api/mcp"
+  }
+}

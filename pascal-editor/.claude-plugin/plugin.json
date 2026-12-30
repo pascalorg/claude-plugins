@@ -1,0 +1,31 @@
+{
+  "name": "pascal-editor",
+  "version": "1.0.0",
+  "description": "Build editable floor plans and 3D models, explore renovations, fit furniture and check dimensions against room scans in Pascal Editor.",
+  "author": {
+    "name": "Pascal Group Inc.",
+    "email": "support@pascal.app",
+    "url": "https://pascal.app"
+  },
+  "displayName": "Pascal Editor",
+  "homepage": "https://editor.pascal.app",
+  "repository": "https://github.com/pascalorg/claude-plugins",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "3d",
+    "architecture",
+    "floor plans",
+    "interior design",
+    "room scans"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://editor.pascal.app/docs/developers/claude",
+  "supportUrl": "https://editor.pascal.app/contact",
+  "privacyPolicyUrl": "https://editor.pascal.app/privacy",
+  "termsOfServiceUrl": "https://editor.pascal.app/terms",
+  "network": {
+    "hosts": [
+      "editor.pascal.app"
+    ]
+  }
+}

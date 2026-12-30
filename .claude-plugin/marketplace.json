@@ -1,0 +1,35 @@
+{
+  "name": "pascal-group",
+  "owner": {
+    "name": "Pascal Group Inc.",
+    "email": "support@pascal.app",
+    "url": "https://pascal.app"
+  },
+  "plugins": [
+    {
+      "name": "pascal-capture",
+      "version": "1.0.0",
+      "description": "Turn site photos, measurements and voice notes into cited reports, punch lists and client updates. Check for missing evidence before leaving a job.",
+      "author": {
+        "name": "Pascal Group Inc.",
+        "email": "support@pascal.app",
+        "url": "https://pascal.app"
+      },
+      "source": "./pascal-capture",
+      "category": "productivity"
+    },
+    {
+      "name": "pascal-editor",
+      "version": "1.0.0",
+      "description": "Build editable floor plans and 3D models, explore renovations, fit furniture and check dimensions against room scans in Pascal Editor.",
+      "author": {
+        "name": "Pascal Group Inc.",
+        "email": "support@pascal.app",
+        "url": "https://pascal.app"
+      },
+      "source": "./pascal-editor",
+      "category": "productivity"
+    }
+  ],
+  "description": "Pascal Group Inc. plugins for documenting site visits with Pascal Capture and designing buildings in Pascal Editor."
+}
